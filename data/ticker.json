@@ -1,5 +1,5 @@
 {
-  "updated": "2026-07-01",
+  "updated": "2026-08-01",
   "ticker": [
     {
       "label": "UNEMP",
@@ -13,9 +13,9 @@
     },
     {
       "label": "CPI",
-      "value": "4.2%",
-      "delta": "0.4",
-      "direction": "up"
+      "value": "3.5%",
+      "delta": "0.7",
+      "direction": "down"
     },
     {
       "label": "EARNINGS",
@@ -46,9 +46,9 @@
     {
       "id": "cpi",
       "label": "CPI (YoY)",
-      "value": "4.2%",
-      "delta": "▲ 0.4 pts",
-      "direction": "up"
+      "value": "3.5%",
+      "delta": "▼ 0.7 pts",
+      "direction": "down"
     },
     {
       "id": "earnings",

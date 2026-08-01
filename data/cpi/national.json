@@ -1,8 +1,15 @@
 {
-  "updated": "2026-07-01T09:56:40.947Z",
+  "updated": "2026-08-01T08:25:54.549Z",
   "seriesId": "CUSR0000SA0",
   "name": "CPI-U All Items (Seasonally Adjusted)",
   "data": [
+    {
+      "year": 2026,
+      "month": 6,
+      "value": 332.568,
+      "momChange": -0.42,
+      "yoyChange": 3.46
+    },
     {
       "year": 2026,
       "month": 5,
