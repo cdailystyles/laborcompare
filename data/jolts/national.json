@@ -1,32 +1,32 @@
 {
-  "updated": "2026-08-01T08:25:54.979Z",
+  "updated": "2026-09-01T11:22:05.936Z",
   "latest": {
     "openings": {
-      "value": 7594,
+      "value": 7359,
       "year": 2026,
-      "month": 5,
-      "change": 9,
-      "direction": "up"
-    },
-    "hires": {
-      "value": 5170,
-      "year": 2026,
-      "month": 5,
-      "change": -45,
+      "month": 6,
+      "change": -178,
       "direction": "down"
     },
-    "quits": {
-      "value": 3065,
+    "hires": {
+      "value": 5348,
       "year": 2026,
-      "month": 5,
-      "change": 22,
+      "month": 6,
+      "change": 96,
+      "direction": "up"
+    },
+    "quits": {
+      "value": 3232,
+      "year": 2026,
+      "month": 6,
+      "change": 79,
       "direction": "up"
     },
     "separations": {
-      "value": 5101,
+      "value": 5351,
       "year": 2026,
-      "month": 5,
-      "change": 63,
+      "month": 6,
+      "change": 91,
       "direction": "up"
     }
   },
@@ -34,8 +34,13 @@
     "openings": [
       {
         "year": 2026,
+        "month": 6,
+        "value": 7359
+      },
+      {
+        "year": 2026,
         "month": 5,
-        "value": 7594
+        "value": 7537
       },
       {
         "year": 2026,
@@ -146,18 +151,18 @@
         "year": 2024,
         "month": 7,
         "value": 7426
-      },
-      {
-        "year": 2024,
-        "month": 6,
-        "value": 7416
       }
     ],
     "hires": [
       {
         "year": 2026,
+        "month": 6,
+        "value": 5348
+      },
+      {
+        "year": 2026,
         "month": 5,
-        "value": 5170
+        "value": 5252
       },
       {
         "year": 2026,
@@ -268,18 +273,18 @@
         "year": 2024,
         "month": 7,
         "value": 5430
-      },
-      {
-        "year": 2024,
-        "month": 6,
-        "value": 5137
       }
     ],
     "quits": [
       {
         "year": 2026,
+        "month": 6,
+        "value": 3232
+      },
+      {
+        "year": 2026,
         "month": 5,
-        "value": 3065
+        "value": 3153
       },
       {
         "year": 2026,
@@ -390,18 +395,18 @@
         "year": 2024,
         "month": 7,
         "value": 3359
-      },
-      {
-        "year": 2024,
-        "month": 6,
-        "value": 3280
       }
     ],
     "separations": [
       {
         "year": 2026,
+        "month": 6,
+        "value": 5351
+      },
+      {
+        "year": 2026,
         "month": 5,
-        "value": 5101
+        "value": 5260
       },
       {
         "year": 2026,
@@ -512,11 +517,6 @@
         "year": 2024,
         "month": 7,
         "value": 5390
-      },
-      {
-        "year": 2024,
-        "month": 6,
-        "value": 5082
       }
     ]
   }
