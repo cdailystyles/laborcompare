@@ -1,41 +1,51 @@
 {
-  "updated": "2026-09-01T11:22:05.936Z",
+  "updated": "2026-10-01T12:45:48.271Z",
   "latest": {
     "openings": {
-      "value": 7359,
+      "value": 7079,
       "year": 2026,
-      "month": 6,
-      "change": -178,
+      "month": 8,
+      "change": -256,
       "direction": "down"
     },
     "hires": {
-      "value": 5348,
+      "value": 5192,
       "year": 2026,
-      "month": 6,
-      "change": 96,
+      "month": 8,
+      "change": 46,
       "direction": "up"
     },
     "quits": {
-      "value": 3232,
+      "value": 3066,
       "year": 2026,
-      "month": 6,
-      "change": 79,
-      "direction": "up"
+      "month": 8,
+      "change": -23,
+      "direction": "down"
     },
     "separations": {
-      "value": 5351,
+      "value": 5070,
       "year": 2026,
-      "month": 6,
-      "change": 91,
-      "direction": "up"
+      "month": 8,
+      "change": -58,
+      "direction": "down"
     }
   },
   "series": {
     "openings": [
       {
         "year": 2026,
+        "month": 8,
+        "value": 7079
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "value": 7335
+      },
+      {
+        "year": 2026,
         "month": 6,
-        "value": 7359
+        "value": 7182
       },
       {
         "year": 2026,
@@ -141,23 +151,23 @@
         "year": 2024,
         "month": 9,
         "value": 6943
-      },
-      {
-        "year": 2024,
-        "month": 8,
-        "value": 7520
-      },
-      {
-        "year": 2024,
-        "month": 7,
-        "value": 7426
       }
     ],
     "hires": [
       {
         "year": 2026,
+        "month": 8,
+        "value": 5192
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "value": 5146
+      },
+      {
+        "year": 2026,
         "month": 6,
-        "value": 5348
+        "value": 5332
       },
       {
         "year": 2026,
@@ -263,23 +273,23 @@
         "year": 2024,
         "month": 9,
         "value": 5427
-      },
-      {
-        "year": 2024,
-        "month": 8,
-        "value": 5204
-      },
-      {
-        "year": 2024,
-        "month": 7,
-        "value": 5430
       }
     ],
     "quits": [
       {
         "year": 2026,
+        "month": 8,
+        "value": 3066
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "value": 3089
+      },
+      {
+        "year": 2026,
         "month": 6,
-        "value": 3232
+        "value": 3213
       },
       {
         "year": 2026,
@@ -385,23 +395,23 @@
         "year": 2024,
         "month": 9,
         "value": 3123
-      },
-      {
-        "year": 2024,
-        "month": 8,
-        "value": 3240
-      },
-      {
-        "year": 2024,
-        "month": 7,
-        "value": 3359
       }
     ],
     "separations": [
       {
         "year": 2026,
+        "month": 8,
+        "value": 5070
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "value": 5128
+      },
+      {
+        "year": 2026,
         "month": 6,
-        "value": 5351
+        "value": 5337
       },
       {
         "year": 2026,
@@ -507,16 +517,6 @@
         "year": 2024,
         "month": 9,
         "value": 5160
-      },
-      {
-        "year": 2024,
-        "month": 8,
-        "value": 5226
-      },
-      {
-        "year": 2024,
-        "month": 7,
-        "value": 5390
       }
     ]
   }

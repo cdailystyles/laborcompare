@@ -1,5 +1,5 @@
 {
-  "updated": "2026-09-01",
+  "updated": "2026-10-01",
   "ticker": [
     {
       "label": "UNEMP",
@@ -13,9 +13,9 @@
     },
     {
       "label": "CPI",
-      "value": "3.3%",
-      "delta": "0.2",
-      "direction": "down"
+      "value": "3.4%",
+      "delta": "0.1",
+      "direction": "up"
     },
     {
       "label": "EARNINGS",
@@ -46,9 +46,9 @@
     {
       "id": "cpi",
       "label": "CPI (YoY)",
-      "value": "3.3%",
-      "delta": "▼ 0.2 pts",
-      "direction": "down"
+      "value": "3.4%",
+      "delta": "▲ 0.1 pts",
+      "direction": "up"
     },
     {
       "id": "earnings",
@@ -67,8 +67,8 @@
     {
       "id": "openings",
       "label": "Job Openings",
-      "value": "7.4M",
-      "delta": "▼ 178.0K",
+      "value": "7.1M",
+      "delta": "▼ 256.0K",
       "direction": "down"
     }
   ]
