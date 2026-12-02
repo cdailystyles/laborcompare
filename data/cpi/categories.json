@@ -1,15 +1,20 @@
 {
-  "updated": "2026-11-01T12:54:57.052Z",
+  "updated": "2026-12-02T01:43:02.213Z",
   "categories": [
     {
       "seriesId": "CUSR0000SAF1",
       "name": "Food",
-      "latestValue": 350.477,
+      "latestValue": 352.134,
       "latestYear": 2026,
-      "latestMonth": 9,
-      "yoyChange": 2.45,
-      "momChange": 0.05,
+      "latestMonth": 10,
+      "yoyChange": null,
+      "momChange": 0.47,
       "history": [
+        {
+          "year": 2026,
+          "month": 10,
+          "value": 352.134
+        },
         {
           "year": 2026,
           "month": 9,
@@ -64,23 +69,23 @@
           "year": 2025,
           "month": 11,
           "value": 342.386
-        },
-        {
-          "year": 2025,
-          "month": 9,
-          "value": 342.086
         }
       ]
     },
     {
       "seriesId": "CUSR0000SAH1",
       "name": "Shelter",
-      "latestValue": 431.908,
+      "latestValue": 433.224,
       "latestYear": 2026,
-      "latestMonth": 9,
-      "yoyChange": 3.22,
-      "momChange": 0.39,
+      "latestMonth": 10,
+      "yoyChange": null,
+      "momChange": 0.3,
       "history": [
+        {
+          "year": 2026,
+          "month": 10,
+          "value": 433.224
+        },
         {
           "year": 2026,
           "month": 9,
@@ -135,23 +140,23 @@
           "year": 2025,
           "month": 11,
           "value": 419.431
-        },
-        {
-          "year": 2025,
-          "month": 9,
-          "value": 418.422
         }
       ]
     },
     {
       "seriesId": "CUSR0000SEHF01",
       "name": "Energy",
-      "latestValue": 306.199,
+      "latestValue": 309.088,
       "latestYear": 2026,
-      "latestMonth": 9,
-      "yoyChange": 4.37,
-      "momChange": 0.25,
+      "latestMonth": 10,
+      "yoyChange": null,
+      "momChange": 0.94,
       "history": [
+        {
+          "year": 2026,
+          "month": 10,
+          "value": 309.088
+        },
         {
           "year": 2026,
           "month": 9,
@@ -206,23 +211,23 @@
           "year": 2025,
           "month": 11,
           "value": 300.112
-        },
-        {
-          "year": 2025,
-          "month": 9,
-          "value": 293.388
         }
       ]
     },
     {
       "seriesId": "CUSR0000SAM",
       "name": "Medical Care",
-      "latestValue": 593.666,
+      "latestValue": 595.675,
       "latestYear": 2026,
-      "latestMonth": 9,
-      "yoyChange": 1.5,
-      "momChange": 0.12,
+      "latestMonth": 10,
+      "yoyChange": null,
+      "momChange": 0.34,
       "history": [
+        {
+          "year": 2026,
+          "month": 10,
+          "value": 595.675
+        },
         {
           "year": 2026,
           "month": 9,
@@ -277,23 +282,23 @@
           "year": 2025,
           "month": 11,
           "value": 585.987
-        },
-        {
-          "year": 2025,
-          "month": 9,
-          "value": 584.872
         }
       ]
     },
     {
       "seriesId": "CUSR0000SAT1",
       "name": "Transportation",
-      "latestValue": 292.518,
+      "latestValue": 292.966,
       "latestYear": 2026,
-      "latestMonth": 9,
-      "yoyChange": 6.98,
-      "momChange": 2.61,
+      "latestMonth": 10,
+      "yoyChange": null,
+      "momChange": 0.15,
       "history": [
+        {
+          "year": 2026,
+          "month": 10,
+          "value": 292.966
+        },
         {
           "year": 2026,
           "month": 9,
@@ -348,23 +353,23 @@
           "year": 2025,
           "month": 11,
           "value": 274.682
-        },
-        {
-          "year": 2025,
-          "month": 9,
-          "value": 273.434
         }
       ]
     },
     {
       "seriesId": "CUSR0000SAA",
       "name": "Apparel",
-      "latestValue": 136.875,
+      "latestValue": 136.985,
       "latestYear": 2026,
-      "latestMonth": 9,
-      "yoyChange": 3.37,
-      "momChange": 0.31,
+      "latestMonth": 10,
+      "yoyChange": null,
+      "momChange": 0.08,
       "history": [
+        {
+          "year": 2026,
+          "month": 10,
+          "value": 136.985
+        },
         {
           "year": 2026,
           "month": 9,
@@ -419,23 +424,23 @@
           "year": 2025,
           "month": 11,
           "value": 131.883
-        },
-        {
-          "year": 2025,
-          "month": 9,
-          "value": 132.411
         }
       ]
     },
     {
       "seriesId": "CUSR0000SAE",
       "name": "Education & Communication",
-      "latestValue": 150.31,
+      "latestValue": 150.458,
       "latestYear": 2026,
-      "latestMonth": 9,
-      "yoyChange": 2.32,
-      "momChange": 0.16,
+      "latestMonth": 10,
+      "yoyChange": null,
+      "momChange": 0.1,
       "history": [
+        {
+          "year": 2026,
+          "month": 10,
+          "value": 150.458
+        },
         {
           "year": 2026,
           "month": 9,
@@ -490,23 +495,23 @@
           "year": 2025,
           "month": 11,
           "value": 147.708
-        },
-        {
-          "year": 2025,
-          "month": 9,
-          "value": 146.905
         }
       ]
     },
     {
       "seriesId": "CUSR0000SAR",
       "name": "Recreation",
-      "latestValue": 145.937,
+      "latestValue": 147.128,
       "latestYear": 2026,
-      "latestMonth": 9,
-      "yoyChange": 2.82,
-      "momChange": 0.51,
+      "latestMonth": 10,
+      "yoyChange": null,
+      "momChange": 0.82,
       "history": [
+        {
+          "year": 2026,
+          "month": 10,
+          "value": 147.128
+        },
         {
           "year": 2026,
           "month": 9,
@@ -561,11 +566,6 @@
           "year": 2025,
           "month": 11,
           "value": 141.262
-        },
-        {
-          "year": 2025,
-          "month": 9,
-          "value": 141.93
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-01T12:54:57.385Z",
+  "fetched": "2026-12-02T01:43:02.546Z",
   "startYear": 2021,
   "endYear": 2026,
   "series": {
@@ -9,12 +9,26 @@
       "data": [
         {
           "year": 2026,
-          "period": "M08",
-          "month": 8,
-          "value": 7079,
+          "period": "M10",
+          "month": 10,
+          "value": 7739,
           "footnotes": [
             "preliminary"
           ]
+        },
+        {
+          "year": 2026,
+          "period": "M09",
+          "month": 9,
+          "value": 7525,
+          "footnotes": []
+        },
+        {
+          "year": 2026,
+          "period": "M08",
+          "month": 8,
+          "value": 7190,
+          "footnotes": []
         },
         {
           "year": 2026,
@@ -493,12 +507,26 @@
       "data": [
         {
           "year": 2026,
-          "period": "M08",
-          "month": 8,
-          "value": 5192,
+          "period": "M10",
+          "month": 10,
+          "value": 5365,
           "footnotes": [
             "preliminary"
           ]
+        },
+        {
+          "year": 2026,
+          "period": "M09",
+          "month": 9,
+          "value": 5469,
+          "footnotes": []
+        },
+        {
+          "year": 2026,
+          "period": "M08",
+          "month": 8,
+          "value": 5271,
+          "footnotes": []
         },
         {
           "year": 2026,
@@ -977,12 +1005,26 @@
       "data": [
         {
           "year": 2026,
-          "period": "M08",
-          "month": 8,
-          "value": 3066,
+          "period": "M10",
+          "month": 10,
+          "value": 3300,
           "footnotes": [
             "preliminary"
           ]
+        },
+        {
+          "year": 2026,
+          "period": "M09",
+          "month": 9,
+          "value": 3434,
+          "footnotes": []
+        },
+        {
+          "year": 2026,
+          "period": "M08",
+          "month": 8,
+          "value": 3044,
+          "footnotes": []
         },
         {
           "year": 2026,
@@ -1461,12 +1503,26 @@
       "data": [
         {
           "year": 2026,
-          "period": "M08",
-          "month": 8,
-          "value": 5070,
+          "period": "M10",
+          "month": 10,
+          "value": 5202,
           "footnotes": [
             "preliminary"
           ]
+        },
+        {
+          "year": 2026,
+          "period": "M09",
+          "month": 9,
+          "value": 5400,
+          "footnotes": []
+        },
+        {
+          "year": 2026,
+          "period": "M08",
+          "month": 8,
+          "value": 5175,
+          "footnotes": []
         },
         {
           "year": 2026,

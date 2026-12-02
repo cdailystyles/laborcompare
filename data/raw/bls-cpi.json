@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-01T12:54:57.052Z",
+  "fetched": "2026-12-02T01:43:02.213Z",
   "startYear": 2021,
   "endYear": 2026,
   "series": {
@@ -7,6 +7,13 @@
       "name": "All Items",
       "seasonal": true,
       "data": [
+        {
+          "year": 2026,
+          "period": "M10",
+          "month": 10,
+          "value": 337.476,
+          "footnotes": []
+        },
         {
           "year": 2026,
           "period": "M09",
@@ -491,6 +498,13 @@
       "data": [
         {
           "year": 2026,
+          "period": "M10",
+          "month": 10,
+          "value": 352.134,
+          "footnotes": []
+        },
+        {
+          "year": 2026,
           "period": "M09",
           "month": 9,
           "value": 350.477,
@@ -971,6 +985,13 @@
       "name": "Shelter",
       "seasonal": true,
       "data": [
+        {
+          "year": 2026,
+          "period": "M10",
+          "month": 10,
+          "value": 433.224,
+          "footnotes": []
+        },
         {
           "year": 2026,
           "period": "M09",
@@ -1455,6 +1476,13 @@
       "data": [
         {
           "year": 2026,
+          "period": "M10",
+          "month": 10,
+          "value": 309.088,
+          "footnotes": []
+        },
+        {
+          "year": 2026,
           "period": "M09",
           "month": 9,
           "value": 306.199,
@@ -1935,6 +1963,13 @@
       "name": "Medical Care",
       "seasonal": true,
       "data": [
+        {
+          "year": 2026,
+          "period": "M10",
+          "month": 10,
+          "value": 595.675,
+          "footnotes": []
+        },
         {
           "year": 2026,
           "period": "M09",
@@ -2419,6 +2454,13 @@
       "data": [
         {
           "year": 2026,
+          "period": "M10",
+          "month": 10,
+          "value": 292.966,
+          "footnotes": []
+        },
+        {
+          "year": 2026,
           "period": "M09",
           "month": 9,
           "value": 292.518,
@@ -2899,6 +2941,13 @@
       "name": "Apparel",
       "seasonal": true,
       "data": [
+        {
+          "year": 2026,
+          "period": "M10",
+          "month": 10,
+          "value": 136.985,
+          "footnotes": []
+        },
         {
           "year": 2026,
           "period": "M09",
@@ -3383,6 +3432,13 @@
       "data": [
         {
           "year": 2026,
+          "period": "M10",
+          "month": 10,
+          "value": 150.458,
+          "footnotes": []
+        },
+        {
+          "year": 2026,
           "period": "M09",
           "month": 9,
           "value": 150.31,
@@ -3865,6 +3921,13 @@
       "data": [
         {
           "year": 2026,
+          "period": "M10",
+          "month": 10,
+          "value": 147.128,
+          "footnotes": []
+        },
+        {
+          "year": 2026,
           "period": "M09",
           "month": 9,
           "value": 145.937,
@@ -4345,6 +4408,13 @@
       "name": "All Items (NSA)",
       "seasonal": false,
       "data": [
+        {
+          "year": 2026,
+          "period": "M10",
+          "month": 10,
+          "value": 337.511,
+          "footnotes": []
+        },
         {
           "year": 2026,
           "period": "M09",

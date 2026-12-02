@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-01",
+  "updated": "2026-12-02",
   "ticker": [
     {
       "label": "UNEMP",
@@ -67,9 +67,9 @@
     {
       "id": "openings",
       "label": "Job Openings",
-      "value": "7.1M",
-      "delta": "▼ 256.0K",
-      "direction": "down"
+      "value": "7.7M",
+      "delta": "▲ 214.0K",
+      "direction": "up"
     }
   ]
 }
