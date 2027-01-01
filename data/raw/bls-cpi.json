@@ -1,12 +1,19 @@
 {
-  "fetched": "2026-12-02T01:43:02.213Z",
-  "startYear": 2021,
-  "endYear": 2026,
+  "fetched": "2027-01-01T14:43:43.611Z",
+  "startYear": 2022,
+  "endYear": 2027,
   "series": {
     "CUSR0000SA0": {
       "name": "All Items",
       "seasonal": true,
       "data": [
+        {
+          "year": 2026,
+          "period": "M11",
+          "month": 11,
+          "value": 337.196,
+          "footnotes": []
+        },
         {
           "year": 2026,
           "period": "M10",
@@ -405,90 +412,6 @@
           "month": 1,
           "value": 282.543,
           "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M12",
-          "month": 12,
-          "value": 280.845,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M11",
-          "month": 11,
-          "value": 278.919,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M10",
-          "month": 10,
-          "value": 276.55,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M09",
-          "month": 9,
-          "value": 273.91,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M08",
-          "month": 8,
-          "value": 272.676,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M07",
-          "month": 7,
-          "value": 271.903,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M06",
-          "month": 6,
-          "value": 270.654,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M05",
-          "month": 5,
-          "value": 268.383,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M04",
-          "month": 4,
-          "value": 266.614,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M03",
-          "month": 3,
-          "value": 264.961,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M02",
-          "month": 2,
-          "value": 263.579,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M01",
-          "month": 1,
-          "value": 262.687,
-          "footnotes": []
         }
       ]
     },
@@ -496,6 +419,13 @@
       "name": "Food",
       "seasonal": true,
       "data": [
+        {
+          "year": 2026,
+          "period": "M11",
+          "month": 11,
+          "value": 353.972,
+          "footnotes": []
+        },
         {
           "year": 2026,
           "period": "M10",
@@ -894,90 +824,6 @@
           "month": 1,
           "value": 290.077,
           "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M12",
-          "month": 12,
-          "value": 287.812,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M11",
-          "month": 11,
-          "value": 286.151,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M10",
-          "month": 10,
-          "value": 283.972,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M09",
-          "month": 9,
-          "value": 281.366,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M08",
-          "month": 8,
-          "value": 279.01,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M07",
-          "month": 7,
-          "value": 277.813,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M06",
-          "month": 6,
-          "value": 275.997,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M05",
-          "month": 5,
-          "value": 273.932,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M04",
-          "month": 4,
-          "value": 272.715,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M03",
-          "month": 3,
-          "value": 271.636,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M02",
-          "month": 2,
-          "value": 271.425,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M01",
-          "month": 1,
-          "value": 271.195,
-          "footnotes": []
         }
       ]
     },
@@ -985,6 +831,13 @@
       "name": "Shelter",
       "seasonal": true,
       "data": [
+        {
+          "year": 2026,
+          "period": "M11",
+          "month": 11,
+          "value": 434.992,
+          "footnotes": []
+        },
         {
           "year": 2026,
           "period": "M10",
@@ -1383,90 +1236,6 @@
           "month": 1,
           "value": 342.858,
           "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M12",
-          "month": 12,
-          "value": 341.931,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M11",
-          "month": 11,
-          "value": 340.544,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M10",
-          "month": 10,
-          "value": 338.948,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M09",
-          "month": 9,
-          "value": 337.357,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M08",
-          "month": 8,
-          "value": 336.022,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M07",
-          "month": 7,
-          "value": 335.446,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M06",
-          "month": 6,
-          "value": 333.835,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M05",
-          "month": 5,
-          "value": 332.111,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M04",
-          "month": 4,
-          "value": 331.208,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M03",
-          "month": 3,
-          "value": 329.947,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M02",
-          "month": 2,
-          "value": 329.124,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M01",
-          "month": 1,
-          "value": 328.535,
-          "footnotes": []
         }
       ]
     },
@@ -1474,6 +1243,13 @@
       "name": "Energy",
       "seasonal": true,
       "data": [
+        {
+          "year": 2026,
+          "period": "M11",
+          "month": 11,
+          "value": 311.324,
+          "footnotes": []
+        },
         {
           "year": 2026,
           "period": "M10",
@@ -1872,90 +1648,6 @@
           "month": 1,
           "value": 238.942,
           "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M12",
-          "month": 12,
-          "value": 231.993,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M11",
-          "month": 11,
-          "value": 231.427,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M10",
-          "month": 10,
-          "value": 230.586,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M09",
-          "month": 9,
-          "value": 226.923,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M08",
-          "month": 8,
-          "value": 225.36,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M07",
-          "month": 7,
-          "value": 223.296,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M06",
-          "month": 6,
-          "value": 222.152,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M05",
-          "month": 5,
-          "value": 222.201,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M04",
-          "month": 4,
-          "value": 220.871,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M03",
-          "month": 3,
-          "value": 218.128,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M02",
-          "month": 2,
-          "value": 218.043,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M01",
-          "month": 1,
-          "value": 216.013,
-          "footnotes": []
         }
       ]
     },
@@ -1963,6 +1655,13 @@
       "name": "Medical Care",
       "seasonal": true,
       "data": [
+        {
+          "year": 2026,
+          "period": "M11",
+          "month": 11,
+          "value": 595.47,
+          "footnotes": []
+        },
         {
           "year": 2026,
           "period": "M10",
@@ -2361,90 +2060,6 @@
           "month": 1,
           "value": 534.695,
           "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M12",
-          "month": 12,
-          "value": 531.045,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M11",
-          "month": 11,
-          "value": 529.542,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M10",
-          "month": 10,
-          "value": 527.649,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M09",
-          "month": 9,
-          "value": 524.874,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M08",
-          "month": 8,
-          "value": 524.693,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M07",
-          "month": 7,
-          "value": 524.307,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M06",
-          "month": 6,
-          "value": 523.099,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M05",
-          "month": 5,
-          "value": 523.97,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M04",
-          "month": 4,
-          "value": 524.465,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M03",
-          "month": 3,
-          "value": 524.024,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M02",
-          "month": 2,
-          "value": 523.675,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M01",
-          "month": 1,
-          "value": 521.832,
-          "footnotes": []
         }
       ]
     },
@@ -2452,6 +2067,13 @@
       "name": "Transportation",
       "seasonal": true,
       "data": [
+        {
+          "year": 2026,
+          "period": "M11",
+          "month": 11,
+          "value": 286.216,
+          "footnotes": []
+        },
         {
           "year": 2026,
           "period": "M10",
@@ -2850,90 +2472,6 @@
           "month": 1,
           "value": 255.072,
           "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M12",
-          "month": 12,
-          "value": 253.578,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M11",
-          "month": 11,
-          "value": 248.483,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M10",
-          "month": 10,
-          "value": 241.398,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M09",
-          "month": 9,
-          "value": 235.677,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M08",
-          "month": 8,
-          "value": 233.59,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M07",
-          "month": 7,
-          "value": 232.566,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M06",
-          "month": 6,
-          "value": 231.308,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M05",
-          "month": 5,
-          "value": 223.986,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M04",
-          "month": 4,
-          "value": 219.103,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M03",
-          "month": 3,
-          "value": 216.519,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M02",
-          "month": 2,
-          "value": 211.471,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M01",
-          "month": 1,
-          "value": 208.739,
-          "footnotes": []
         }
       ]
     },
@@ -2941,6 +2479,13 @@
       "name": "Apparel",
       "seasonal": true,
       "data": [
+        {
+          "year": 2026,
+          "period": "M11",
+          "month": 11,
+          "value": 136.872,
+          "footnotes": []
+        },
         {
           "year": 2026,
           "period": "M10",
@@ -3339,90 +2884,6 @@
           "month": 1,
           "value": 125.476,
           "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M12",
-          "month": 12,
-          "value": 124.753,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M11",
-          "month": 11,
-          "value": 123.61,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M10",
-          "month": 10,
-          "value": 122.57,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M09",
-          "month": 9,
-          "value": 121.051,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M08",
-          "month": 8,
-          "value": 121.505,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M07",
-          "month": 7,
-          "value": 121.319,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M06",
-          "month": 6,
-          "value": 121.339,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M05",
-          "month": 5,
-          "value": 120.794,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M04",
-          "month": 4,
-          "value": 119.692,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M03",
-          "month": 3,
-          "value": 118.484,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M02",
-          "month": 2,
-          "value": 118.14,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M01",
-          "month": 1,
-          "value": 119.065,
-          "footnotes": []
         }
       ]
     },
@@ -3430,6 +2891,13 @@
       "name": "Education & Communication",
       "seasonal": true,
       "data": [
+        {
+          "year": 2026,
+          "period": "M11",
+          "month": 11,
+          "value": 150.997,
+          "footnotes": []
+        },
         {
           "year": 2026,
           "period": "M10",
@@ -3828,90 +3296,6 @@
           "month": 1,
           "value": 143.895,
           "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M12",
-          "month": 12,
-          "value": 143.751,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M11",
-          "month": 11,
-          "value": 143.659,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M10",
-          "month": 10,
-          "value": 143.628,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M09",
-          "month": 9,
-          "value": 143.393,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M08",
-          "month": 8,
-          "value": 142.935,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M07",
-          "month": 7,
-          "value": 142.634,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M06",
-          "month": 6,
-          "value": 142.424,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M05",
-          "month": 5,
-          "value": 142.268,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M04",
-          "month": 4,
-          "value": 141.967,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M03",
-          "month": 3,
-          "value": 141.435,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M02",
-          "month": 2,
-          "value": 141.667,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M01",
-          "month": 1,
-          "value": 141.557,
-          "footnotes": []
         }
       ]
     },
@@ -3919,6 +3303,13 @@
       "name": "Recreation",
       "seasonal": true,
       "data": [
+        {
+          "year": 2026,
+          "period": "M11",
+          "month": 11,
+          "value": 147.264,
+          "footnotes": []
+        },
         {
           "year": 2026,
           "period": "M10",
@@ -4317,90 +3708,6 @@
           "month": 1,
           "value": 127.943,
           "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M12",
-          "month": 12,
-          "value": 127.045,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M11",
-          "month": 11,
-          "value": 127.338,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M10",
-          "month": 10,
-          "value": 127.554,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M09",
-          "month": 9,
-          "value": 126.563,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M08",
-          "month": 8,
-          "value": 126.313,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M07",
-          "month": 7,
-          "value": 125.634,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M06",
-          "month": 6,
-          "value": 124.894,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M05",
-          "month": 5,
-          "value": 124.563,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M04",
-          "month": 4,
-          "value": 124.266,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M03",
-          "month": 3,
-          "value": 123.164,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M02",
-          "month": 2,
-          "value": 122.718,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M01",
-          "month": 1,
-          "value": 122.133,
-          "footnotes": []
         }
       ]
     },
@@ -4408,6 +3715,13 @@
       "name": "All Items (NSA)",
       "seasonal": false,
       "data": [
+        {
+          "year": 2026,
+          "period": "M11",
+          "month": 11,
+          "value": 336.04,
+          "footnotes": []
+        },
         {
           "year": 2026,
           "period": "M10",
@@ -4805,90 +4119,6 @@
           "period": "M01",
           "month": 1,
           "value": 281.148,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M12",
-          "month": 12,
-          "value": 278.802,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M11",
-          "month": 11,
-          "value": 277.948,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M10",
-          "month": 10,
-          "value": 276.589,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M09",
-          "month": 9,
-          "value": 274.31,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M08",
-          "month": 8,
-          "value": 273.567,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M07",
-          "month": 7,
-          "value": 273.003,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M06",
-          "month": 6,
-          "value": 271.696,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M05",
-          "month": 5,
-          "value": 269.195,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M04",
-          "month": 4,
-          "value": 267.054,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M03",
-          "month": 3,
-          "value": 264.877,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M02",
-          "month": 2,
-          "value": 263.014,
-          "footnotes": []
-        },
-        {
-          "year": 2021,
-          "period": "M01",
-          "month": 1,
-          "value": 261.582,
           "footnotes": []
         }
       ]
